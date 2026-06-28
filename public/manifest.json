@@ -1,0 +1,28 @@
+{
+  "short_name": "Locked In",
+  "name": "Locked In - Track Progress & Lock In",
+  "description": "A high-intensity, offline-first progress tracker and streak commitment device.",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "type": "image/png",
+      "sizes": "192x192"
+    },
+    {
+      "src": "icon-512.png",
+      "type": "image/png",
+      "sizes": "512x512"
+    },
+    {
+      "src": "maskable-icon.png",
+      "type": "image/png",
+      "sizes": "512x512",
+      "purpose": "maskable"
+    }
+  ],
+  "start_url": "/",
+  "background_color": "#0A0B0D",
+  "theme_color": "#0A0B0D",
+  "display": "standalone",
+  "orientation": "portrait"
+}
